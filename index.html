@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Agen Perjalanan Terbaik</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <span>Wanderlust</span>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <a href="#destinations">Destinasi</a>
+                <a href="#services">Layanan</a>
+                <a href="#about">Tentang Kami</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+            <button class="book-btn" id="bookBtn">Pesan Sekarang</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Temukan Petualangan Berikutnya Anda</h1>
+        <p>Jelajahi dunia dengan pengalaman perjalanan terkurasi kami</p>
+        <div class="search-container">
+            <div class="search-grid">
+                <div class="search-input">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <select id="destinationSelect">
+                        <option value="">Pilih Tujuan</option>
+                        <option value="bali">Bali, Indonesia</option>
+                        <option value="paris">Paris, Prancis</option>
+                        <option value="tokyo">Tokyo, Jepang</option>
+                        <option value="santorini">Santorini, Yunani</option>
+                        <option value="newyork">New York, AS</option>
+                        <option value="dubai">Dubai, UEA</option>
+                    </select>
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-calendar"></i>
+                    <input type="date" id="checkInDate">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-calendar"></i>
+                    <input type="date" id="checkOutDate">
+                </div>
+                <div class="search-input">
+                    <i class="fas fa-users"></i>
+                    <select id="guestsSelect">
+                        <option value="1">1 Tamu</option>
+                        <option value="2" selected>2 Tamu</option>
+                        <option value="3">3 Tamu</option>
+                        <option value="4">4 Tamu</option>
+                        <option value="5">5+ Tamu</option>
+                    </select>
+                </div>
+            </div>
+            <button class="search-btn" id="searchBtn">Cari Destinasi</button>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Layanan Kami</h2>
+                <p>Segala yang Anda butuhkan untuk perjalanan sempurna</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-plane"></i></div>
+                    <h3>Pemesanan Tiket Pesawat</h3>
+                    <p>Harga terbaik untuk penerbangan domestik dan internasional</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-hotel"></i></div>
+                    <h3>Reservasi Hotel</h3>
+                    <p>Akomodasi mewah hingga ekonomis di seluruh dunia</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-car"></i></div>
+                    <h3>Sewa Mobil</h3>
+                    <p>Layanan sewa mobil terpercaya dengan harga kompetitif</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-map"></i></div>
+                    <h3>Tur Kustom</h3>
+                    <p>Pengalaman perjalanan yang dipersonalisasi sesuai keinginan Anda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="section" style="background-color: #f1f5f9;">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Destinasi Populer</h2>
+                <p>Pengalaman terpilih untuk setiap pelancong</p>
+            </div>
+            <div class="destinations-grid" id="destinations-container">
+                <!-- Akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Tentang Wanderlust</h2>
+                <p>Kami telah melayani ribuan pelancong sejak 2010</p>
+            </div>
+            <div style="text-align: center; padding: 32px; background: #f8fafc; border-radius: 12px;">
+                <p>Tim profesional kami siap membantu Anda merencanakan liburan impian.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Apa Kata Pelanggan Kami</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" style="background: #f8fafc; padding: 24px; border-radius: 12px;">
+                    <p>"Pengalaman luar biasa! Semuanya terorganisir dengan sempurna."</p>
+                    <div style="margin-top: 16px; font-weight: 600;">— Ahmad S.</div>
+                </div>
+                <div class="testimonial-card" style="background: #f8fafc; padding: 24px; border-radius: 12px;">
+                    <p>"Layanan luar biasa dari awal hingga akhir. Sangat direkomendasikan!"</p>
+                    <div style="margin-top: 16px; font-weight: 600;">— Siti R.</div>
+                </div>
+                <div class="testimonial-card" style="background: #f8fafc; padding: 24px; border-radius: 12px;">
+                    <p>"Agen perjalanan terbaik yang pernah saya gunakan."</p>
+                    <div style="margin-top: 16px; font-weight: 600;">— Budi W.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" style="background-color: #f1f5f9;">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Tim kami siap membantu merencanakan liburan impian Anda</p>
+            </div>
+            <div style="text-align: center; padding: 32px;">
+                <p>Email: info@wanderlust.co.id</p>
+                <p>Telepon: +62 21 1234 5678</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Siap untuk Petualangan Berikutnya?</h2>
+        <p>Bergabunglah dengan ribuan pelancong puas yang telah menjelajahi dunia bersama kami</p>
+        <div class="cta-buttons">
+            <button class="cta-btn cta-primary" id="ctaBookBtn">Pesan Perjalanan Anda</button>
+            <button class="cta-btn cta-secondary" id="ctaContactBtn">Hubungi Kami</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="logo" style="color: white; margin-bottom: 16px;">
+                    <i class="fas fa-plane"></i>
+                    <span>Wanderlust</span>
+                </div>
+                <p>Mitra tepercaya Anda untuk pengalaman perjalanan tak terlupakan.</p>
+            </div>
+            <div>
+                <h3 style="font-size: 1.125rem; margin-bottom: 16px;">Destinasi</h3>
+                <div style="color: #94a3b8;">Asia • Eropa • Amerika • Afrika</div>
+            </div>
+            <div>
+                <h3 style="font-size: 1.125rem; margin-bottom: 16px;">Layanan</h3>
+                <div style="color: #94a3b8;">Tiket • Hotel • Sewa Mobil • Tur</div>
+            </div>
+            <div>
+                <h3 style="font-size: 1.125rem; margin-bottom: 16px;">Kontak</h3>
+                <div style="color: #94a3b8;">Jakarta, Indonesia</div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wanderlust Agen Perjalanan. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
